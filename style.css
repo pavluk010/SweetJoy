@@ -1,0 +1,263 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    background-image: url("./background.png");
+  
+
+    background-size: cover;
+       background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100% 120vh;
+}
+
+
+.container {
+    max-width: 1440px;
+    padding: 0 80px;
+    margin: 0 auto;
+}
+
+
+
+
+
+.logo{
+    font-weight: 600;
+    font-size: 35px;
+    color: #401A0E;
+}
+
+.header__flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__nav {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  
+}
+
+.header__items {
+    color: #C96F78;
+    text-decoration: none;
+     
+}
+
+
+.header__btn{
+    border: none;
+    border-radius: 30px;
+    background-color: #401A0E;
+    color: #FFFFFF;
+     padding: 16px 32px;
+     cursor: pointer;
+}
+
+
+
+
+.main__list {
+    display: flex;
+    gap: 20px;
+    color: #401A0E;
+    list-style: none;
+    background-color: #F5C9C2;
+ font-family: 'Poppins', sans-serif;
+    width: fit-content;
+    padding: 10px 20px;
+    border-radius: 30px;
+}
+
+
+.main__name{
+ font-family: 'Playfair Display', serif;
+    font-size: 76px;
+    font-weight: 700;
+    line-height: 1.1;
+    color: #401A0E;
+}
+
+
+.main__about{
+     font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #75594F;
+}
+
+
+.main__btn{
+     background-color: #401A0E;
+    color: #FFFFFF;
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+
+    padding: 18px 36px;
+    border: none;
+    border-radius: 30px;
+
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.main__btn:hover {
+    background-color: #71321F;
+}
+
+.main__btn:focus-visible {
+    outline: 3px solid #D96B83;
+    outline-offset: 4px;
+}
+
+.main__hero{
+    padding-top: 50px;
+}
+
+
+
+
+@media  (max-width: 768px) {
+
+    body {
+        background-size: auto 100vh;
+        background-position: center top;
+        background-color: pink;
+    }
+
+    .container {
+        max-width: 100%;
+        padding: 0 24px;
+    }
+
+
+    .header__flex {
+        flex-direction: column;
+        gap: 20px;
+        padding-top: 20px;
+    }
+
+    .logo {
+        font-size: 30px;
+    }
+
+    .header__nav {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .header__items {
+        font-size: 14px;
+    }
+
+    .header__btn {
+        padding: 12px 26px;
+        font-size: 14px;
+    }
+
+    /* Main */
+    .main__hero {
+        padding-top: 35px;
+        text-align: center;
+    }
+
+    .main__list {
+        margin: 0 auto 25px;
+        gap: 12px;
+        padding: 8px 15px;
+        font-size: 13px;
+    }
+
+    .main__name {
+        font-size: 44px;
+        line-height: 1.15;
+    }
+
+    .main__about {
+        font-size: 16px;
+        line-height: 1.5;
+        max-width: 450px;
+        margin: 20px auto;
+    }
+
+    .main__btn {
+        font-size: 16px;
+        padding: 14px 28px;
+    }
+}
+
+
+
+@media screen and (max-width: 480px) {
+
+    .container {
+        padding: 0 16px;
+    }
+
+    .logo {
+        font-size: 27px;
+    }
+
+    .header__nav {
+        gap: 12px;
+    }
+
+    .header__items {
+        font-size: 12px;
+    }
+
+    .main__name {
+        font-size: 36px;
+    }
+
+    .main__about {
+        font-size: 14px;
+    }
+
+    .main__list {
+        gap: 8px;
+        font-size: 11px;
+    }
+
+    .main__btn {
+        font-size: 15px;
+        padding: 13px 25px;
+    }
+
+    body {
+        background-size: auto 85vh;
+        background-position: center bottom;
+        background-color: pink;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+    body {
+        background-image: none;
+background: linear-gradient(
+    135deg,
+    #FFE0E8 0%,
+    #F8C8D8 50%,
+    #F3B6CC 100%
+);    }
+}
+
+/* Мобільні */
+@media screen and (max-width: 480px) {
+    body {
+        background-image: none;
+background: linear-gradient(
+    135deg,
+    #FFE0E8 0%,
+    #F8C8D8 50%,
+    #F3B6CC 100%
+);    }
+}
+
